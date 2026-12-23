@@ -1,0 +1,5 @@
+# Auth properties hold pod URLs, client IDs and scopes. Keep them local.
+# fusionEnv.properties is already tracked, so this rule alone does not cover it.
+# In a clone with real values, also run:
+#   git update-index --skip-worktree core/auth/fusionEnv.properties
+*.properties
