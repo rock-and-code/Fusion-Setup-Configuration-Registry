@@ -1,0 +1,4 @@
+# Filled-in pod files identify a customer and its Fusion pod. Keep them local.
+*
+!.gitignore
+!pod.properties.example

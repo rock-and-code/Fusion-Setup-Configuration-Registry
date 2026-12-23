@@ -1,0 +1,26 @@
+# One file per customer pod. Copy to <customer>-<pod>.properties in this folder
+# (for example acme-dev.properties); git ignores the copy.
+# Set environment to the pod's name, and enroll each pod once under that same name:
+#   fusion_auth_setup.py trust --fusion-url URL --environment NAME --client-id ID
+# Never add clientSecret, tokens or passwords here.
+# Select a pod with: fusion_login.py --properties core/auth/envs/<file>.properties
+environment=<ENV_NAME>
+restBaseUrl=<FUSION_BASE_URL>
+clientId=<YOUR_CLIENT_ID>
+redirectUrl=http://127.0.0.1:8765/oauth/callback
+# fscr required scopes
+ai_scope=
+boss_scope=
+fusion_common_scope=
+scope=
+# fscr optional scopes
+km_scope=
+rmc_scope=
+cpq_scope=
+fs_restBaseUrl=
+fs_scope=
+cdp_restBaseUrl=
+cdp_scope=
+erp_scope=
+# Express mode Oracle CDN proxy support (including macOS discovery). Set false for direct access.
+enableProxy=true
